@@ -1,0 +1,49 @@
+[
+  {
+    "question": "What data structure does Python's `list.append()` operate on?",
+    "options": ["Array", "Linked list", "Dynamic array", "Tree"],
+    "correct_answer": "Dynamic array",
+    "explanation": "CPython lists are implemented as dynamic (resizable) arrays.",
+    "category": "python"
+  },
+  {
+    "question": "Which keyword creates a generator function in Python?",
+    "options": ["return", "yield", "async", "lambda"],
+    "correct_answer": "yield",
+    "explanation": "A function containing `yield` becomes a generator when called.",
+    "category": "python"
+  },
+  {
+    "question": "What does JSON stand for?",
+    "options": [
+      "Java Standard Object Notation",
+      "JavaScript Object Notation",
+      "Joined Syntax Object Node",
+      "JavaScript Syntax Objects Only"
+    ],
+    "correct_answer": "JavaScript Object Notation",
+    "explanation": "JSON originated from JavaScript's object literal syntax.",
+    "category": "general"
+  },
+  {
+    "question": "What is the time complexity of binary search on a sorted array?",
+    "options": ["O(n)", "O(log n)", "O(n log n)", "O(1)"],
+    "correct_answer": "O(log n)",
+    "explanation": "Binary search halves the search space on each comparison.",
+    "category": "algorithms"
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Venus", "Jupiter", "Mars", "Saturn"],
+    "correct_answer": "Mars",
+    "explanation": "Iron oxide (rust) on its surface gives Mars its reddish color.",
+    "category": "science"
+  },
+  {
+    "question": "What HTTP status code means 'Not Found'?",
+    "options": ["200", "301", "404", "500"],
+    "correct_answer": "404",
+    "explanation": "404 indicates the server couldn't find the requested resource.",
+    "category": "general"
+  }
+]

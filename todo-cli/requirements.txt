@@ -1,0 +1,5 @@
+# No third-party dependencies are required to run todo.py —
+# it only uses the Python standard library (argparse, json, os, sys, datetime).
+
+# Development / testing dependencies:
+pytest>=7.4.0
